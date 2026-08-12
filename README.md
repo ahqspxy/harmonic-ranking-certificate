@@ -1,9 +1,9 @@
 # Reproducible exact-integer verification of the 240-step score
 
-This bundle supports a reproducible exact-integer computation for
-Harmonic Ranking with the 240-level
-piecewise-constant score function \(h^\star\) defined in the main
-manuscript `../edge_weighted_oblivious_matching.tex`.
+This repository contains the reproducible exact-integer verification
+artifact for the 240-level piecewise-constant score function
+\(h^\star\) analyzed in *Harmonic Ranking for Edge-Weighted Oblivious
+Matching*.
 
 The bundle stores the score and rounded capacities, then recomputes a
 maximum flow and its source-reachable residual cut. It does **not**
@@ -69,8 +69,8 @@ n=240 scale=1000000000000 flow_integer=698015475248 cut_integer=698015475248 val
 
 Every finite capacity is
 \(\lfloor 10^{12}c_e\rfloor\), so the reported value divided by
-\(10^{12}\) is below the exact finite-network value. The accompanying
-note proves that this exact cell-network value is a universal
+\(10^{12}\) is below the exact finite-network value. The accompanying paper proves
+that this exact cell-network value is a universal
 approximation guarantee for Harmonic Ranking with \(h^\star\).
 
 For the competitive lower bound, the feasible flow value is the
